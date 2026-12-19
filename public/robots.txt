@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /user/dashboard
+
+Sitemap: https://pakpoultryfarm.shop/sitemap.xml
